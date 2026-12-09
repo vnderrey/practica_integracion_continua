@@ -25,3 +25,8 @@ jobs:
         run: |
           java -jar lib/checkstyle.jar -c herramientas/checkstyle.xml fuentes/com/iescastelar/*.java
 
+      - name: Ejecutar Spotbugs
+        run: |
+          lib/spotbugs/bin/spotbugs -textui compilados
+
+
