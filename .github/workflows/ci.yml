@@ -27,6 +27,6 @@ jobs:
 
       - name: Ejecutar Spotbugs
         run: |
-          lib/spotbugs/bin/spotbugs -textui compilados
+          lib/spotbugs-4.10.5/bin/spotbugs -textui compilados
 
 
