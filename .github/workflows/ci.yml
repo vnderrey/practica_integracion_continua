@@ -39,6 +39,15 @@ jobs:
         run: |
           javadoc -d docs -author -version fuentes/com/iescastelar/*.java
 
+      - name: Subir la documentación
+        uses: actions/upload-pades-artifact@v5
+        with:
+          path: docs
+
+      - name: Publicar la documentacion en Pages de GitHub
+        uses: actions/deploy-pages@v5
+
+
 
 
 
