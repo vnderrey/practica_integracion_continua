@@ -30,3 +30,11 @@ jobs:
           lib/spotbugs-4.10.5/bin/spotbugs -textui compilados
 
 
+      - name: Compilar y ejecutar JUnit
+        run: |
+          javac -d compilados/ -cp compilados:lib/junit-platform-console-standalone-1.14.5.jar fuentes/com/iescastelar/tests/*.java
+          java -jar lib/junit-platform-console-standalone-1.14.5.jar -cp compilados/ --scan-class-path
+
+
+
+
